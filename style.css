@@ -1,0 +1,40 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 56px; 
+}
+
+
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('public/uploads/Summer Collection 2025.jpg');
+    background-size:contain;
+    background-position: center;
+    height: 80vh; 
+}
+
+#about {
+    background-color: #f8f9fa;
+}
+
+.product-card {
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: fill;
+}
+
+#contact {
+    background-color: #ffffff;
+}
+
+footer {
+    background-color: #343a40;
+}
